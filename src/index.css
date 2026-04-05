@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-50: #f0f9ff;
+  --color-brand-100: #e0f2fe;
+  --color-brand-200: #bae6fd;
+  --color-brand-500: #0ea5e9;
+  --color-brand-600: #0284c7;
+  --color-brand-700: #0369a1;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans;
+}
+
+.math-card {
+  @apply bg-white rounded-2xl shadow-sm border border-slate-200 p-6 transition-all hover:shadow-md;
+}
+
+.btn-primary {
+  @apply bg-brand-600 text-white px-6 py-3 rounded-xl font-semibold transition-all hover:bg-brand-700 active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.btn-secondary {
+  @apply bg-white text-slate-700 border border-slate-200 px-6 py-3 rounded-xl font-semibold transition-all hover:bg-slate-50 active:scale-95;
+}
+
+.option-btn {
+  @apply w-full text-left p-4 rounded-xl border-2 border-slate-100 transition-all hover:border-brand-200 hover:bg-brand-50 active:scale-[0.99] flex items-center gap-3;
+}
+
+.option-btn.correct {
+  @apply border-emerald-500 bg-emerald-50 text-emerald-700;
+}
+
+.option-btn.wrong {
+  @apply border-rose-500 bg-rose-50 text-rose-700;
+}
+
